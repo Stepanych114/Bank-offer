@@ -1,0 +1,70 @@
+{
+  "industries": {
+    "medical": { "okved": ["86"], "weight": 1.2 },
+    "retail": { "okved": ["47"], "weight": 1.0 },
+    "it": { "okved": ["62"], "weight": 1.3 },
+    "construction": { "okved": ["41"], "weight": 1.1 },
+    "transport": { "okved": ["49"], "weight": 1.05 },
+    "education": { "okved": ["85"], "weight": 0.9 },
+    "finance": { "okved": ["64"], "weight": 1.5 },
+    "horeca": { "okved": ["56"], "weight": 1.0 },
+    "services": { "okved": ["96"], "weight": 0.85 }
+  },
+
+  "offers": [
+    {
+      "id": "ACQUIRING",
+      "title": "Эквайринг",
+      "desc": "Приём безналичных платежей от клиентов. Подходит для увеличения доли безналичной выручки.",
+      "baseScore": 70,
+      "industries": ["medical", "retail", "horeca"],
+      "segmentBoost": {
+        "growth": 10,
+        "mature": 15
+      }
+    },
+    {
+      "id": "RKO",
+      "title": "РКО",
+      "desc": "Расчётно-кассовое обслуживание. Базовое банковское сопровождение бизнеса и ведение всех расчётных операций.",
+      "baseScore": 80,
+      "industries": ["all"],
+      "segmentBoost": {
+        "startup": 5,
+        "growth": 5,
+        "mature": 10
+      }
+    },
+    {
+      "id": "LOAN",
+      "title": "Кредит на развитие бизнеса",
+      "desc": "Финансирование роста компании. Подходит для расширения деятельности и увеличения оборотного капитала.",
+      "baseScore": 50,
+      "industries": ["it", "construction", "manufacturing", "retail"],
+      "segmentBoost": {
+        "startup": -10,
+        "mature": 15
+      }
+    },
+    {
+      "id": "PAYROLL",
+      "title": "Зарплатный проект",
+      "desc": "Автоматизация выплат сотрудникам. Упрощает управление фондом оплаты труда и снижает операционную нагрузку.",
+      "baseScore": 60,
+      "industries": ["all"],
+      "segmentBoost": {
+        "mature": 10
+      }
+    },
+    {
+      "id": "DEPOSITS",
+      "title": "Депозиты для бизнеса",
+      "desc": "Размещение свободных средств под проценты. Позволяет эффективно управлять временно свободной ликвидностью.",
+      "baseScore": 40,
+      "industries": ["finance", "services", "manufacturing"],
+      "segmentBoost": {
+        "mature": 20
+      }
+    }
+  ]
+}
